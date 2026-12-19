@@ -42,12 +42,12 @@
 
       <div class="sidebar-info">
         <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Pranjali Sharma" width="80"
-            style="border-radius:20px;object-fit:cover;object-position:center top;">
+          <img src="./assets/images/pranjali-profile.jpeg" alt="Portrait of Pranjali Sharma" width="80"
+            style="border-radius:20px;object-fit:cover;object-position:center 24%;">
         </figure>
         <div class="info-content">
           <h1 class="name" title="Pranjali Sharma">Pranjali Sharma</h1>
-          <p class="title">Software Developer</p>
+          <p class="title">Software Engineer · Full Stack</p>
         </div>
         <button class="info_more-btn" data-sidebar-btn>
           <span>Show Contacts</span>
@@ -147,18 +147,19 @@
           <h2 class="h2 article-title">About me</h2>
         </header>
 
+        <section class="intro-banner">
+          <p class="eyebrow">JAVA · SPRING BOOT · ANGULAR</p>
+          <h3>Building thoughtful experiences, <span>from API to interface.</span></h3>
+          <p>Software Engineer at Mphasis, creating full-stack applications with a focus on reliable backend services and clear, responsive user experiences.</p>
+          <a class="download-resume-btn" href="./Resume_PranjaliSharma.pdf" download="Pranjali_Sharma_Resume.pdf"><ion-icon name="download-outline"></ion-icon> Download résumé</a>
+        </section>
+
         <section class="about-text">
           <p>
-            I am a Software Developer at Mphasis Limited, bringing over a year of hands-on experience in the technology
-            industry. With a strong foundation in both backend and frontend development, I specialize in Java, Spring
-            Framework, Spring Boot, Maven, SQL, JDBC, and JPA on the server side, complemented by proficiency in
-            Angular and Node.js for frontend and runtime environments, as well as C++.
+            I am a Software Engineer at Mphasis Limited with experience building full-stack web applications. I work across backend services with Java, Spring Boot, REST APIs, JPA/Hibernate and MySQL, and frontend experiences with Angular, TypeScript, HTML and CSS.
           </p>
           <p>
-            I am committed to building robust, scalable software solutions that drive meaningful impact. I continue to
-            grow my expertise in modern software development practices — from REST API design and test automation to
-            full-stack integration and cloud fundamentals.
-          </p>
+            I enjoy working across the full development lifecycle: translating requirements into backend logic, shaping data access, integrating APIs and refining the interface. I also bring hands-on experience with Selenium and TestNG automation, Postman API testing and AWS Cloud Foundations.\n          </p>
         </section>
 
         <!-- SERVICES -->
@@ -173,9 +174,7 @@
               <div class="service-content-box">
                 <h4 class="h4 service-item-title">Backend Development</h4>
                 <p class="service-item-text">
-                  Building scalable REST APIs and backend systems using <strong>Java, Spring Boot & Spring MVC</strong>.
-                  Experienced in designing clean architecture, role-based access control, and integrating
-                  <strong>JPA/Hibernate</strong> for efficient database operations with MySQL.
+                  Developing Java services and REST APIs with <strong>Spring Boot, Spring MVC, JPA/Hibernate and MySQL</strong>, including CRUD workflows, data access and secure role-based features.
                 </p>
               </div>
             </li>
@@ -187,9 +186,7 @@
               <div class="service-content-box">
                 <h4 class="h4 service-item-title">Frontend Development</h4>
                 <p class="service-item-text">
-                  Crafting responsive, dynamic UIs using <strong>Angular, TypeScript, HTML & CSS</strong>.
-                  Skilled in building component-based applications, integrating RESTful APIs, and delivering
-                  seamless user experiences across devices.
+                  Building responsive interfaces with <strong>Angular, TypeScript, HTML and CSS</strong>, connecting component-based screens to REST APIs and shaping smooth end-to-end workflows.
                 </p>
               </div>
             </li>
@@ -206,6 +203,11 @@
         <header>
           <h2 class="h2 article-title">Resume</h2>
         </header>
+
+        <div class="resume-download-row">
+          <p>Explore my experience and technical toolkit.</p>
+          <a class="download-resume-btn" href="./Resume_PranjaliSharma.pdf" download="Pranjali_Sharma_Resume.pdf"><ion-icon name="download-outline"></ion-icon> Download résumé</a>
+        </div>
 
         <section class="timeline">
           <div class="title-wrapper">
@@ -279,15 +281,17 @@
             </div>
 
             <div class="skill-category-card">
-              <h4 class="skill-cat-title"><ion-icon name="server-outline"></ion-icon> Backend Frameworks</h4>
+              <h4 class="skill-cat-title"><ion-icon name="server-outline"></ion-icon> Backend &amp; API Development</h4>
               <div class="skill-tags">
                 <span class="skill-tag tag-blue">Spring Boot</span>
                 <span class="skill-tag tag-blue">Spring MVC</span>
+                <span class="skill-tag tag-blue">Spring Framework</span>
                 <span class="skill-tag tag-cyan">Node.js</span>
                 <span class="skill-tag tag-purple">Maven</span>
                 <span class="skill-tag tag-cyan">JPA</span>
                 <span class="skill-tag tag-cyan">Hibernate</span>
                 <span class="skill-tag tag-orange">RESTful APIs</span>
+                <span class="skill-tag tag-orange">API Integration</span>
               </div>
             </div>
 
@@ -379,7 +383,39 @@
             </ul>
           </div>
 
+          <p class="projects-intro">Selected work across full-stack engineering, with my D&amp;A project featured first.</p>
+
           <ul class="project-list">
+
+            <!-- D&A Project: featured portfolio priority -->
+            <li class="project-item active project-featured" data-filter-item data-category="full stack">
+              <a href="#" class="project-card-link" data-title="D&A Project">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <div class="project-placeholder project-placeholder-4">
+                    <ion-icon name="analytics-outline"></ion-icon>
+                    <span>D&amp;A Project · Featured</span>
+                  </div>
+                </figure>
+                <h3 class="project-title">D&amp;A Project <span class="featured-label">Featured</span></h3>
+                <p class="project-category">Full Stack</p>
+              </a>
+            </li>
+
+            <!-- Leave Management -->
+            <li class="project-item active" data-filter-item data-category="full stack">
+              <a href="#" class="project-card-link" data-title="Leave Management">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <div class="project-placeholder project-placeholder-2">
+                    <ion-icon name="calendar-outline"></ion-icon>
+                    <span>Leave Management</span>
+                  </div>
+                </figure>
+                <h3 class="project-title">Leave Management</h3>
+                <p class="project-category">Full Stack</p>
+              </a>
+            </li>
 
             <!-- Emergency Rescue Reporting -->
             <li class="project-item active" data-filter-item data-category="full stack">

@@ -2,6 +2,16 @@
 
 // ─── PROJECT DATA ─────────────────────────────────────────────────────────────
 const projectData = {
+  "D&A Project": {
+    category: "Full Stack · Featured",
+    desc: `My featured D&A project, highlighted as the primary project in my portfolio.`,
+    github: ""
+  },
+  "Leave Management": {
+    category: "Full Stack",
+    desc: `A leave management application for submitting leave requests and following their review through an organized workflow.`,
+    github: ""
+  },
   "Emergency Rescue Reporting": {
     category: "Full Stack",
     github: "https://github.com/SharmaPranjali25/Emergency_Rescue_Reporting",
