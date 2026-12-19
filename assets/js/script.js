@@ -4,12 +4,45 @@
 const projectData = {
   "D&A Project": {
     category: "Full Stack · Featured",
-    desc: `My featured D&A project, highlighted as the primary project in my portfolio.`,
+    desc: `D&A TPV (Total Portfolio View), BNY
+
+OVERVIEW
+An enterprise portfolio management and investment analytics platform for portfolio data workflows.
+
+TECH STACK
+Java · Spring Boot · REST APIs · Angular · TypeScript · HTML · CSS · JUnit · Eagle Investment System
+
+KEY FEATURES
+• Historical Comparison: compare portfolio data across two dates, export to PDF, image or Excel, and share links that reopen the comparison.
+• TPV Explorer: consolidated portfolio panel with charts, a searchable table and an interactive 3D view with configurable axes and colours, rotate, zoom and box select.
+• Export portfolio views to image, CSV and Excel; maintained existing Navigator functionality.
+
+MY CONTRIBUTION
+• Co-developed the backend and Angular frontend features.
+• Maintained unit test coverage above the team's 85% bar.
+• Restructured large features into reusable components after peer review.
+
+DATE
+Apr 2026 – Present`,
     github: ""
   },
   "Leave Management": {
     category: "Full Stack",
-    desc: `A leave management application for submitting leave requests and following their review through an organized workflow.`,
+    desc: `Leave Management · Mphasis Elevate
+
+OVERVIEW
+A full-stack employee leave management application with role-based access for Employees, Managers and HR.
+
+TECH STACK
+Angular · TypeScript · HTML · CSS · Java · Spring Boot · REST APIs · MySQL
+
+KEY FEATURES
+• Employees can apply for leave and review their leave balance and request history.
+• Managers can approve or reject requests through a dashboard.
+• HR can monitor leave records through an HR dashboard.
+
+OUTCOME
+Designed to improve transparency and reduce manual effort.`,
     github: ""
   },
   "Emergency Rescue Reporting": {
@@ -26,7 +59,7 @@ MY ROLE & CONTRIBUTION:
 • Developed multiple API endpoints for CRUD operations on employee data, attendance records, and emergency incident management
 • Integrated JPA/Hibernate for efficient database operations and implemented custom query methods for complex data retrieval
 • Enforced role-based access control for sensitive emergency data and ensured secure data handling
-• Validated all critical workflows through comprehensive API testing via Postman`
+• Designed and implemented 15+ REST API endpoints with input validation and exception handling\r\n• Optimized data access using custom JPQL queries for complex retrievals\r\n• Validated all critical workflows through comprehensive API testing via Postman`
   },
   "Developer Hub": {
     category: "Full Stack",
